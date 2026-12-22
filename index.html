@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Look — try it on with the closet you already own</title>
+<meta name="description" content="Before you buy, see what an item adds to your wardrobe: new outfits, duplicates, cost per wear — and see yourself in the best outfits with Clothsy AI try-on.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true">2L</span><div><h1>Second Look</h1><p class="tag">Before you buy it, try it on <em>with the clothes you already own.</em></p></div></div>
+  <div id="mode" class="mode" role="status">checking…</div>
+</header>
+
+<main>
+  <section class="intro" id="intro" aria-label="How Second Look works">
+    <ol class="how">
+      <li><b>Pick the item</b> you're about to buy.</li>
+      <li><b>Instant verdict</b> against your closet — new outfits, duplicates, cost per wear. Free, no AI credits.</li>
+      <li><b>See yourself</b> in the best outfits — each garment layered on with a Clothsy AI try-on.</li>
+    </ol>
+    <button type="button" id="quick-demo" class="ghost strong">Run the 20-second demo</button>
+  </section>
+
+  <section class="steps">
+    <article class="card" id="step-item">
+      <h2><span class="n">1</span> The item you're thinking of buying</h2>
+      <div id="shop" class="shop" role="list"></div>
+      <details class="own">
+        <summary>…or add any product photo</summary>
+        <div class="form" id="cand-form">
+          <label>Photo <input type="file" accept="image/jpeg,image/png" id="cand-file"></label>
+          <label>Name <input type="text" id="cand-name" placeholder="e.g. linen overshirt" maxlength="60"></label>
+          <label>Type <select id="cand-cat"></select></label>
+          <label>Price ($) <input type="number" id="cand-price" min="0" step="1" placeholder="49"></label>
+          <label>Main colour <input type="color" id="cand-color" value="#888888"></label>
+          <button type="button" id="cand-add" class="ghost">Use this item</button>
+        </div>
+      </details>
+    </article>
+
+    <article class="card" id="step-closet">
+      <h2><span class="n">2</span> Your closet <small id="closet-count"></small></h2>
+      <div id="closet" class="closet" role="list"></div>
+      <details class="own">
+        <summary>Add something you own</summary>
+        <div class="form" id="own-form">
+          <label>Photo <input type="file" accept="image/jpeg,image/png" id="own-file"></label>
+          <label>Name <input type="text" id="own-name" placeholder="e.g. grey hoodie" maxlength="60"></label>
+          <label>Type <select id="own-cat"></select></label>
+          <label>Main colour <input type="color" id="own-color" value="#888888"></label>
+          <button type="button" id="own-add" class="ghost">Add to closet</button>
+        </div>
+      </details>
+      <div class="row"><button type="button" id="closet-demo" class="link">Load demo closet</button><button type="button" id="closet-clear" class="link">Empty closet</button></div>
+    </article>
+
+    <article class="card" id="step-me">
+      <h2><span class="n">3</span> You <small>(only needed for the try-on pictures)</small></h2>
+      <div class="me">
+        <img id="me-img" alt="Your photo" hidden>
+        <div class="me-ctl">
+          <label class="file">Add a photo of yourself <input type="file" accept="image/jpeg,image/png" id="me-file"></label>
+          <label class="consent"><input type="checkbox" id="me-consent"> <span>I'm an adult, this is a photo of me, and I agree to it being sent to <b>Clothsy AI</b> to make virtual try-on previews. Uploaded photos are deleted automatically within 35 days.</span></label>
+          <button type="button" id="me-demo" class="link">Use the illustrated demo model instead</button>
+          <p class="hint" id="me-hint">Tip: a full-length, front-facing photo of just you works best.</p>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <div class="cta col"><button type="button" id="go" class="primary" disabled>Give it a second look</button><p class="hint" id="go-hint">Pick an item in step 1 to start.</p></div>
+
+  <section class="card verdict-card" id="verdict" aria-live="polite" hidden></section>
+  <section class="card" id="looks" hidden></section>
+</main>
+
+<footer>
+  <p>Second Look · try-ons by <b>Clothsy AI</b>. Every try-on image is AI-generated — the real fit may differ. Your closet stays in this browser; your photo is only sent when you ask for try-ons.</p>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

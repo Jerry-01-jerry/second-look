@@ -1,0 +1,14 @@
+{
+  "name": "second-look",
+  "version": "0.1.0",
+  "description": "Before you buy it, try it on with the clothes you already own. Closet-aware purchase check + chained Clothsy AI try-ons.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node server/dev.mjs 8090",
+    "dev:fake": "FAKE_CLOTHSY=1 node server/dev.mjs 8090",
+    "test": "node --test tests/unit.test.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
