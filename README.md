@@ -5,7 +5,7 @@
 Second Look is a pre-purchase check for online clothes shopping, built on the [Clothsy AI try-on API](https://clothsyai.fabricvton.com/docs/api/) for HackTheFashion Global'26 (track: **Try-On Commerce**).
 
 - **Live demo (demo mode, simulated try-ons):** https://second-look-tryon.netlify.app
-- **Video with real Clothsy try-ons:** VIDEO_LINK_PLACEHOLDER
+- **Video with real Clothsy try-ons:** https://youtu.be/EAs1J8ZsfHg
 
 The public demo deliberately runs in **demo mode**: the Clothsy key must stay server-side and private, and a public key would let anyone spend the credits. The video shows the same app in live mode against the real Clothsy API (real try-on calls, latencies and the "Under the hood" call log on screen).
 
